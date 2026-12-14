@@ -50,26 +50,6 @@ I enjoy understanding how systems work under the hood, building things from scra
 
 ---
 
-### Selected Projects
-
-**[Auto Trader](https://github.com/MrImmortal09/auto-trader)**
-
-Multi-agent trading platform focused on algorithmic strategies, execution, and portfolio management.
-
-**[OSM Agentic AI](https://github.com/digvijay-555/osm_agentic_ai_core)**
-
-An AI-powered lead generation pipeline leveraging OpenStreetMap, embeddings, vector search, and local LLMs.
-
-**[TxnTrace](https://github.com/digvijay-555/txntrace)**
-
-A transaction tracking application built to simplify financial activity monitoring.
-
-**[Inox](https://inox-eight.vercel.app)**
-
-A web application built with a focus on modern frontend engineering and user experience.
-
----
-
 ### GitHub Stats
 
 <div align="center">
